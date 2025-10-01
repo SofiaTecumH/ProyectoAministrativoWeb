@@ -1,0 +1,187 @@
+/*Login */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+}
+
+.login-body{
+  background: linear-gradient(to bottom, #528b5e, #9fe6b0);
+  height: 100vh;
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-container {
+  width: 100%;
+  max-width: 360px;
+  margin: 100px auto;
+  padding: 30px 25px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  text-align: left;
+}
+input[type="text"],
+input[type="password"],
+ button {
+  text-align: left;
+  width: 100%;
+  padding: 12px 0px;
+  margin: 10px 0;
+  border: none;
+  border-bottom: 2px solid #ccc;
+  background: transparent;
+  font-size: 16px;
+  color: #333;
+  transition: border-color 0.3s ease;
+}
+input:focus {
+  border-bottom-color: #68b065;
+  outline: none;
+}
+
+.btn-ingresar {
+  text-align: center;
+  background-color: #498250; /* Color de fondo */
+  color: #fff;               /* Color del texto */
+  border: none;              /* Sin borde */
+  border-radius: 20px;        /* Esquinas redondeadas */
+  padding: 12px;
+  font-size: 16px;
+  width: 120px;
+  margin: 10px auto;
+  display: block;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-ingresar:hover {
+  background-color: #71d086; /* Color al pasar el mouse */
+}
+
+
+/*Header*/
+
+.main-header {
+  background-color: #4CAF50;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.user-info {
+  font-size: 16px;
+}
+
+.logout-link {
+  margin-left: 20px;
+  color: #fff;
+  text-decoration: underline;
+}
+.logout-link:hover {
+  color: #ffeb3b;
+}
+
+/*Body*/
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f9f9f9;
+  margin: 0;
+  padding: 0;
+}
+
+.dashboard-container {
+  padding: 40px;
+  text-align: center;
+}
+
+.module-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.module-card {
+  background-color: #fff;
+  border: 2px solid #4CAF50;
+  border-radius: 10px;
+  padding: 20px;
+  text-decoration: none;
+  color: #333;
+  font-size: 18px;
+  transition: 0.3s ease;
+}
+
+.module-card:hover {
+  background-color: #e8f5e9;
+  transform: scale(1.05);
+}
+
+.logout {
+  border-color: #f44336;
+  color: #f44336;
+}
+.logout:hover {
+  background-color: #ffebee;
+}
+
+/*Footer */
+
+.main-footer {
+  background-color: #4CAF50;
+  color: white;
+  text-align: center;
+  padding: 15px 30px;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  font-size: 14px;
+  box-shadow: 0 -2px 5px rgba(0,0,0,0.1);
+}
+
+/*rrhh*/
+
+.rrhh-container {
+  padding: 40px;
+}
+
+.btn-agregar {
+  display: inline-block;
+  margin-bottom: 20px;
+  padding: 10px 20px;
+  background-color: #4CAF50;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.tabla-empleados {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tabla-empleados th, .tabla-empleados td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.tabla-empleados th {
+  background-color: #f2f2f2;
+}
+
+.tabla-empleados tr:hover {
+  background-color: #f9f9f9;
+}

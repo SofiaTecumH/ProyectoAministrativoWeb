@@ -1,0 +1,303 @@
+/*Login */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+}
+.login-container {
+  width: 300px;
+  margin: 100px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+input, button {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+}
+
+/*Header*/
+
+.main-header {
+  background-color: #4CAF50;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.user-info {
+  font-size: 16px;
+}
+
+.logout-link {
+  margin-left: 20px;
+  color: #fff;
+  text-decoration: underline;
+}
+.logout-link:hover {
+  color: #ffeb3b;
+}
+
+/*Body*/
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f9f9f9;
+  margin: 0;
+  padding: 0;
+}
+
+.dashboard-container {
+  padding: 40px;
+  text-align: center;
+}
+
+.module-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.module-card {
+  background-color: #fff;
+  border: 2px solid #4CAF50;
+  border-radius: 10px;
+  padding: 20px;
+  text-decoration: none;
+  color: #333;
+  font-size: 18px;
+  transition: 0.3s ease;
+}
+
+.module-card:hover {
+  background-color: #e8f5e9;
+  transform: scale(1.05);
+}
+
+.logout {
+  border-color: #f44336;
+  color: #f44336;
+}
+.logout:hover {
+  background-color: #ffebee;
+}
+
+/*Footer */
+
+.main-footer {
+  background-color: #4CAF50;
+  color: white;
+  text-align: center;
+  padding: 15px 30px;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  font-size: 14px;
+  box-shadow: 0 -2px 5px rgba(0,0,0,0.1);
+}
+
+/*rrhh*/
+
+.rrhh-container {
+  padding: 40px;
+}
+
+.btn-agregar {
+  display: inline-block;
+  margin-bottom: 20px;
+  padding: 10px 20px;
+  background-color: #4CAF50;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.tabla-empleados {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tabla-empleados th, .tabla-empleados td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.tabla-empleados th {
+  background-color: #f2f2f2;
+}
+
+.tabla-empleados tr:hover {
+  background-color: #f9f9f9;
+}
+
+/*Formulario*/
+
+.form-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.form-container h2 {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+form label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+form input, form select, form button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+form button {
+  background-color: #4CAF50;
+  color: white;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background-color: #45a049;
+}
+
+.btn-volver {
+  display: block;
+  margin-top: 20px;
+  text-align: center;
+  color: #4CAF50;
+  text-decoration: none;
+}
+
+/*Principal RRHH*/
+
+.modulo-container {
+  display: flex;
+  min-height: 80vh;
+}
+
+.sidebar {
+  width: 220px;
+  background-color: #f4f4f4;
+  padding: 20px;
+  border-right: 1px solid #ccc;
+}
+
+.sidebar h3 {
+  margin-bottom: 15px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  margin-bottom: 10px;
+}
+
+.sidebar ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+.sidebar ul li a:hover {
+  color: #4CAF50;
+}
+
+.contenido {
+  flex: 1;
+  padding: 40px;
+}
+
+/*asistencias*/
+
+.form-asistencia {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 25px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.form-asistencia label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+  color: #333;
+}
+
+.form-asistencia input,
+.form-asistencia select,
+.form-asistencia button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.form-asistencia button {
+  background-color: #4CAF50;
+  color: white;
+  font-weight: bold;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.form-asistencia button:hover {
+  background-color: #45a049;
+}
+
+.tabla-empleados {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 30px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+.tabla-empleados th,
+.tabla-empleados td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.tabla-empleados th {
+  background-color: #f2f2f2;
+  font-weight: bold;
+  color: #333;
+}
+
+.tabla-empleados tr:hover {
+  background-color: #f9f9f9;
+}
+
+.tabla-empleados td {
+  color: #555;
+}
